@@ -1,0 +1,29 @@
+name: vina
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - ipython
+  - rdkit
+  - scikit-learn
+  - xgboost
+  - umap-learn
+  - hdbscan
+  - swig
+  - boost-cpp
+  - libboost
+  - sphinx
+  - sphinx_rtd_theme
+  - meeko
+  - openbabel
+  - pip
+  - pip:
+      - vina

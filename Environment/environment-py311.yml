@@ -1,0 +1,24 @@
+name: py3.11
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11.0
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - ipython
+  - mdtraj
+  - openbabel
+  - rdkit
+  - pubchempy
+  - biopython
+  - scikit-learn
+  - xgboost
+  - umap-learn
+  - hdbscan
+  - pip
