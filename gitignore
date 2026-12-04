@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated workflow outputs
+**/00_Output/
+**/01_Output/
+**/02_Output/
+**/03_Output/
+**/04_Output/
+**/05_Output/
+**/06_Output/
+
+# Generated molecular structures and docking intermediates
+**/SDF_OB/
+**/SDF_Hopt/
+**/SDF_Host/
+**/PDBQT_Host/
+**/Guest_3D/
+**/Representatives_3D/
+**/Rep_3D_Out/
+**/Filtered_Chunks/
+**/Expanded/
+
+# Generated model and log files
+*.joblib
+*.pkl
+*.log
+
+# External source files not redistributed
+Data/Unlabeled/Original/CID-SMILES.gz
+Data/CyD_3D/Original_CIF/*.cif
+
+# Local environment folders
+.conda/
+venv/
+.venv/
